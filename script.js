@@ -37,6 +37,7 @@ copyBtn.addEventListener("click", () => {
   if (!password) return;
   try {
       navigator.clipboard.writeText(password);
+    passwordToast.textContent = "Password Copied"
       passwordToast.classList.add("active");
       setTimeout(() => {
           passwordToast.classList.remove("active");
@@ -47,3 +48,4 @@ copyBtn.addEventListener("click", () => {
     console.error("Failed to copy", err);
   }
 });
+
